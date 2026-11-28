@@ -1,0 +1,17 @@
+{
+  "name": "mcp_project",
+  "version": "1.0.0",
+  "description": "Invoice server with an MCP endpoint, dashboard and public client pages.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/e2e.test.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "better-sqlite3": "^11.0.0",
+    "express": "^4.19.2",
+    "zod": "^3.23.8"
+  }
+}
