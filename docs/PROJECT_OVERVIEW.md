@@ -5,7 +5,7 @@
 ## Live links
 
 | What | Link |
-|---|---|
+
 | Live app | https://mcp-project-tzhn.onrender.com/ |
 | Demo dashboard | https://mcp-project-tzhn.onrender.com/w/demo-reviewer-4f9c2a71b8e3d605 |
 | MCP link (add to Claude) | https://mcp-project-tzhn.onrender.com/mcp/demo-reviewer-4f9c2a71b8e3d605 |
@@ -28,7 +28,6 @@ Freelancers and small agencies bill clients by hand and then forget to chase lat
 
 ## How it works
 
-```
 Customer's own Claude plan (does all the thinking and writing)
         |
         |  MCP over HTTPS: POST /mcp/<workspace-token>
@@ -37,7 +36,7 @@ MCP_Project server (Node.js + Express, no AI)  <-->  SQLite database
         |                          |
 Dashboard  /w/<token>        Client page  /i/<id>
 (owner edits, live refresh)  (view tracking, overdue stamp, "I've paid")
-```
+
 
 **Claude does:** understanding the request, writing line items and notes, drafting reminder emails. The customer's own Claude plan pays for this.
 
@@ -92,7 +91,6 @@ Numbers below are targets, not results.
 
 ## Project structure
 
-```
 mcp_project/
 ├── server.js                      Starts the app
 ├── package.json, Dockerfile, render.yaml
@@ -121,16 +119,8 @@ mcp_project/
 │       └── NotFoundPage.js
 ├── tests/e2e.test.js              End-to-end test with a real MCP client
 └── docs/                          PROJECT_OVERVIEW.md, PITCH_SCRIPT.md
-```
 
-To change how a page looks, edit its folder under `src/views/`. To change what Claude can do, edit `src/mcp/tools.js`. Invoice rules live in `src/services/invoiceService.js`.
 
-## Submission checklist
 
-- [x] Works from Claude: six MCP tools
-- [x] A person can change it: editable dashboard
-- [x] Live on the internet: https://mcp-project-tzhn.onrender.com/
-- [x] No AI inside
-- [ ] Connector tested in claude.ai
-- [ ] Video recorded (5 minutes or less)
-- [ ] Form submitted with video, live app and MCP link
+
+
